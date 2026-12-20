@@ -23,29 +23,24 @@
     margin: 10px;
 }
 
-.search{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
 .res-logo{
     width: 250px;
     height: 250px;
 }
 
 .res-card{
-    background-color: #f0f0f0;
-    width: 250px;
-    padding: 20px;
-    cursor: pointer;
-    margin: 5px;
+     background-color: #f0f0f0;
+     width: 250px;
+     padding: 20px;
+     cursor: pointer;
+     margin: 5px;
 }
 
 .res-container{
     display: flex;
     flex-wrap: wrap;
-    
+    align-items: center;
+    justify-content: center;
 }
 
 .filter-container{
@@ -55,6 +50,41 @@
 
 .filter-btn{
     padding: 5px;
+    margin: 5px;
+    background-color: #f0f0f0;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+.search{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.shimmer-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.shimmer-card{
+    background-color: #f0f0f0;
+    width: 250px;
+    height: 400px;
+    padding: 20px;
+    margin: 5px;
+}
+
+.login-btn{
+    padding: 5px;
+    margin: 5px;
+    background-color: #f0f0f0;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+.search-btn{
     margin: 5px;
     background-color: #f0f0f0;
     border: 1px solid black;
